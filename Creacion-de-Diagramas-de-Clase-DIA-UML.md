@@ -76,5 +76,5 @@ https://ingsotfwarekarlacevallos.wordpress.com/2015/07/02/uml-relaciones-entre-c
 
 
 **Anexos**
-
+![clase](https://d2slcw3kip6qmk.cloudfront.net/marketing/discovery/UML_use_case_diagram.png)
 
