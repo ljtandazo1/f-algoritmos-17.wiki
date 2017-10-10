@@ -80,6 +80,10 @@ https://ingsotfwarekarlacevallos.wordpress.com/2015/07/02/uml-relaciones-entre-c
 
 
 **Anexos**
+**Diagrama de Clases**
 
 ![Diagrama de Clases](http://www.scielo.org.co/img/revistas/rium/v5n9/v5n9a10fig02.JPG)
+
+**Interfaz UML**
+
 ![Interfaz UML](http://dia-installer.de/doc/en/graphics/dia--integrated.png)
