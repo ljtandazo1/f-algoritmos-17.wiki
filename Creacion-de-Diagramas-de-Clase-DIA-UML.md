@@ -30,16 +30,16 @@ Un diagrama de clases en Lenguaje Unificado de Modelado (UML) es un tipo de diag
 
 **private (-):** El atributo solo sera accesible desde dentro de la clase.
 
-**protected (#)** El atributo no sera accesible desde fuera de la clase, pero si por metodos de la clase, ademas de las subclases.
+**protected (#)** El atributo no sera accesible desde fuera de la clase, pero si por métodos de la clase, ademas de las subclases.
 
 3. Operaciones/Métodos -> Son aquellas actividades que se pueden desarrollar con o para este objeto,por ejemplo:**abrir**,**cerrar**,**buscar**
-* **Tipos de Metodos (Nivel de acceso)**
+* **Tipos de Métodos (Nivel de acceso)**
 
-**public (+):** El metodo sera visible o accesible dentro o fuera de la clase.
+**public (+):** El método sera visible o accesible dentro o fuera de la clase.
 
-**private (-):** El metodo solo sera accesible desde dentro de la clase.
+**private (-):** El método solo sera accesible desde dentro de la clase.
 
-**protected (#)** El metodo no sera accesible desde fuera de la clase, pero si por metodos de la clase, ademas de las subclases que se deriven### .
+**protected (#)** El método no sera accesible desde fuera de la clase, pero si por métodos de la clase, ademas de las subclases que se deriven.
 
 **Relaciones entre Clases**
 
@@ -59,16 +59,16 @@ La agregación es una asociación con unas connotaciones semánticas más defini
 
 * Los diagramas de clases nos ofrecen mecanismos básicos  para capturar y modelar un sistema desde sus distintos puntos de vista ya que representa su estructura estática.
 
-* Existen programas como netbeans que nos permite la creacion de diagramas UML, y lo cual nos permite generar codigo a partir de nuestro diagrama de clases.
+* Existen programas como netbeans que nos permite la creación de diagramas UML, y lo cual nos permite generar código a partir de nuestro diagrama de clases.
 
 **Recomendaciones:**
 
 * UML no debe ser tratado como un lenguaje de programación, sino como un lenguaje de modelado.
 
-* EL software DIA nos permite el uso de una interfaz grafica para el mejor modelado de las clases y asi una mejor relacion en las mismas.
+* EL software DIA nos permite el uso de una interfaz gráfica para el mejor modelado de las clases y así una mejor relación en las mismas.
 
 
-**Bibliografia**
+**Bibliográfia**
 
 https://www.lucidchart.com/pages/es/qu%C3%A9-es-el-lenguaje-unificado-de-modelado-uml
 
@@ -80,6 +80,7 @@ https://ingsotfwarekarlacevallos.wordpress.com/2015/07/02/uml-relaciones-entre-c
 
 
 **Anexos**
+
 **Diagrama de Clases**
 
 ![Diagrama de Clases](http://www.scielo.org.co/img/revistas/rium/v5n9/v5n9a10fig02.JPG)
