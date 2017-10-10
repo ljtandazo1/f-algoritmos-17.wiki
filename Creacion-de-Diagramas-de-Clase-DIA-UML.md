@@ -59,9 +59,13 @@ La agregación es una asociación con unas connotaciones semánticas más defini
 
 * Los diagramas de clases nos ofrecen mecanismos básicos  para capturar y modelar un sistema desde sus distintos puntos de vista ya que representa su estructura estática.
 
-* UML no debe ser tratado como un lenguaje de programación, sino como un lenguaje de modelado.
+* Existen programas como netbeans que nos permite la creacion de diagramas UML, y lo cual nos permite generar codigo a partir de nuestro diagrama de clases.
 
 **Recomendaciones:**
+
+* UML no debe ser tratado como un lenguaje de programación, sino como un lenguaje de modelado.
+
+* EL software DIA nos permite el uso de una interfaz grafica para el mejor modelado de las clases y asi una mejor relacion en las mismas.
 
 
 **Bibliografia**
@@ -76,5 +80,5 @@ https://ingsotfwarekarlacevallos.wordpress.com/2015/07/02/uml-relaciones-entre-c
 
 
 **Anexos**
-![clase](https://d2slcw3kip6qmk.cloudfront.net/marketing/discovery/UML_use_case_diagram.png)
+![Diagrama de Clases con sus Respectivos Elementos](https://www.google.com.ec/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjO3b-3kOfWAhUJ5yYKHR21D7wQjRwIBw&url=http%3A%2F%2Fwww.scielo.org.co%2Fscielo.php%3Fscript%3Dsci_arttext%26pid%3DS1692-33242006000200010&psig=AOvVaw1wOgmOIpDbDsq1i2PG80rb&ust=1507761766320229)
 
