@@ -4,16 +4,16 @@
 
 ***
 
-*Desarrollo:**
+**Desarrollo:**
 
-Software DIA**
+**Software DIA**
 
 Dia es una aplicación informática de propósito general para la creación de distintos tipos de diagramas entre ellos:
 * Diagramas de Flujo
 * Diagramas UML
 * Diagramas de Redes
 
-##Diagramas de CLase UML**
+**Diagramas de CLase UML**
 
 Un diagrama de clases en Lenguaje Unificado de Modelado (UML) es un tipo de diagrama de estructura estática que describe la estructura de un sistema mostrando las clases del sistema, sus atributos, operaciones (o métodos), y las relaciones entre los objetos.
 
@@ -80,5 +80,5 @@ https://ingsotfwarekarlacevallos.wordpress.com/2015/07/02/uml-relaciones-entre-c
 
 
 **Anexos**
-![Diagrama de Clases con sus Respectivos Elementos](https://www.google.com.ec/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjO3b-3kOfWAhUJ5yYKHR21D7wQjRwIBw&url=http%3A%2F%2Fwww.scielo.org.co%2Fscielo.php%3Fscript%3Dsci_arttext%26pid%3DS1692-33242006000200010&psig=AOvVaw1wOgmOIpDbDsq1i2PG80rb&ust=1507761766320229)
 
+![Diagrama de Clases](http://www.scielo.org.co/img/revistas/rium/v5n9/v5n9a10fig02.JPG)
